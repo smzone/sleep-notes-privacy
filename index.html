@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<!--
+    隐私政策（中英双语，单文件自包含）。
+
+    这份文件有两个用途，内容必须保持一致，所以只维护这一份：
+      1. 应用内离线查看 —— AboutActivity 通过 file:///android_res/raw/privacy_policy.html 加载
+      2. 公网托管 —— Google Play Console 的商店信息里必须填一个公开可访问的隐私政策 URL，
+         直接把本文件传到 GitHub Pages 等静态托管即可
+
+    ⚠️ 内容变更时记得同步更新顶部的「最后更新」日期
+-->
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>隐私政策 · Privacy Policy — 睡眠灵感录音 / Sleep Notes</title>
+<style>
+  :root {
+    --bg: #ffffff;
+    --fg: #1c1b1f;
+    --muted: #5f5d67;
+    --accent: #6750a4;
+    --card: #f5f2fa;
+    --border: #e3e0e8;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #141218;
+      --fg: #e6e0e9;
+      --muted: #a9a4b0;
+      --accent: #cfbcff;
+      --card: #1f1c25;
+      --border: #322f38;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 20px 18px 56px;
+    background: var(--bg);
+    color: var(--fg);
+    font-family: -apple-system, "Segoe UI", Roboto, "Noto Sans SC", "Helvetica Neue", sans-serif;
+    font-size: 15px;
+    line-height: 1.75;
+    -webkit-text-size-adjust: 100%;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; }
+  h1 { font-size: 22px; margin: 0 0 4px; }
+  h2 {
+    font-size: 18px; margin: 34px 0 10px;
+    padding-top: 18px; border-top: 1px solid var(--border);
+  }
+  h3 { font-size: 15px; margin: 20px 0 6px; }
+  p, li { margin: 8px 0; }
+  ul { padding-left: 22px; }
+  a { color: var(--accent); }
+  .meta { color: var(--muted); font-size: 13px; margin-bottom: 20px; }
+  .nav { margin: 0 0 24px; font-size: 14px; }
+  .callout {
+    background: var(--card);
+    border-left: 3px solid var(--accent);
+    border-radius: 6px;
+    padding: 12px 14px;
+    margin: 16px 0;
+  }
+  .callout strong { color: var(--accent); }
+  code {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 4px; padding: 1px 5px; font-size: 13px;
+  }
+  table { border-collapse: collapse; width: 100%; margin: 14px 0; font-size: 14px; }
+  th, td { border: 1px solid var(--border); padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { background: var(--card); font-weight: 600; }
+  .placeholder { background: #ffe08a; color: #4a3800; padding: 1px 6px; border-radius: 4px; }
+  @media (prefers-color-scheme: dark) {
+    .placeholder { background: #6b5300; color: #ffe9a8; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<h1>隐私政策 / Privacy Policy</h1>
+<p class="meta">
+  睡眠灵感录音（Sleep Notes）· 最后更新：2026 年 8 月 16 日<br>
+  Sleep Notes · Last updated: August 16, 2026
+</p>
+<p class="nav"><a href="#zh">中文</a> &nbsp;·&nbsp; <a href="#en">English</a></p>
+
+<!-- ==================== 中文 ==================== -->
+<h2 id="zh">中文</h2>
+
+<div class="callout">
+  <strong>一句话总结：</strong>本应用不收集、不上传、不共享你的任何数据。
+  所有录音、照片和笔记都只保存在你自己的手机上。
+  本应用<strong>甚至没有申请联网权限</strong>，在技术上就不具备把数据传出设备的能力。
+</div>
+
+<h3>1. 我们收集什么</h3>
+<p><strong>我们不收集任何个人信息。</strong>本应用没有账号体系，不需要注册或登录，
+不读取你的设备标识（如 IMEI、广告 ID、Android ID），不含任何统计分析、崩溃上报或广告 SDK。</p>
+
+<h3>2. 应用会访问哪些权限，以及为什么</h3>
+<table>
+  <tr><th>权限</th><th>用途</th><th>数据去向</th></tr>
+  <tr>
+    <td>麦克风<br><code>RECORD_AUDIO</code></td>
+    <td>录制你的语音备忘。<strong>仅在你主动触发后才开始录音</strong>（熄屏双击音量下键、或点击通知栏按钮），应用不会持续监听。</td>
+    <td>音频文件只写入本机的应用私有目录</td>
+  </tr>
+  <tr>
+    <td>通知<br><code>POST_NOTIFICATIONS</code></td>
+    <td>在睡前模式开启期间显示常驻通知，让你随时知道服务在运行，并可一键停止。</td>
+    <td>不产生数据</td>
+  </tr>
+  <tr>
+    <td>前台服务<br><code>FOREGROUND_SERVICE</code></td>
+    <td>使应用在熄屏后仍能响应你的录音指令。</td>
+    <td>不产生数据</td>
+  </tr>
+  <tr>
+    <td>唤醒锁 / 震动</td>
+    <td>熄屏时保持响应；录音开始与停止时以震动给出反馈，便于闭眼操作。</td>
+    <td>不产生数据</td>
+  </tr>
+  <tr>
+    <td>拍照</td>
+    <td>为笔记添加照片。本应用<strong>不申请相机权限</strong>，而是调用系统相机应用完成拍摄。</td>
+    <td>照片只写入本机的应用私有目录</td>
+  </tr>
+</table>
+<p>本应用<strong>未申请</strong>以下权限：联网、定位、通讯录、电话状态、读取外部存储、无障碍服务。</p>
+
+<h3>3. 你的数据保存在哪里</h3>
+<p>全部数据都保存在本机的应用专属目录中，其他应用无法读取：</p>
+<ul>
+  <li>录音与转写文本：<code>/Android/data/com.inspiration.sleeprecorder/files/Music/Recordings/</code></li>
+  <li>笔记正文、笔记附件（图片与录音）：应用内部存储目录</li>
+  <li>偏好设置（如睡前模式开关）：应用私有的 SharedPreferences</li>
+</ul>
+<p>这些数据<strong>不会自动云备份</strong>——我们已在应用中关闭了 Android 的自动备份功能。</p>
+
+<h3>4. 语音转文字如何工作</h3>
+<p>语音识别<strong>完全在你的设备本地完成</strong>，使用内置的开源离线模型
+（Vosk，Apache-2.0 许可）。音频<strong>不会</strong>被发送到任何云端识别服务。</p>
+
+<h3>5. 数据共享</h3>
+<p>我们不与任何第三方共享你的数据，因为我们根本不持有你的数据。</p>
+<p>唯一的数据外流途径完全由你主动发起：当你在录音列表中点击「分享」，
+或点击「复制」把转写文本放入剪贴板时，数据会交给你选择的那个应用。
+此后如何处理，取决于该应用自身的隐私政策。</p>
+
+<h3>6. 数据保留与删除</h3>
+<ul>
+  <li>你可以在应用内随时删除任意录音、笔记或照片，删除即从设备上移除。</li>
+  <li><strong>卸载应用会一并删除全部数据</strong>，无需额外操作。</li>
+  <li>我们没有服务器，因此不存在「向我们申请删除数据」这一说。</li>
+</ul>
+
+<h3>7. 儿童隐私</h3>
+<p>本应用是一款普通的录音笔记工具，并非面向 13 岁以下儿童设计，也不会有意收集儿童的任何信息
+（事实上不收集任何人的信息）。</p>
+
+<h3>8. 录音的合法使用</h3>
+<p>请注意：许多国家和地区对录制他人对话有法律限制。
+<strong>请勿在未经他人同意的情况下录制他人</strong>，并请遵守你所在地区关于录音的法律法规。
+本应用仅为个人语音备忘而设计。</p>
+
+<h3>9. 开源组件</h3>
+<ul>
+  <li><strong>Vosk</strong>（语音识别引擎）— Apache License 2.0</li>
+  <li><strong>vosk-model-small-cn-0.22</strong>（中文语音模型）— Apache License 2.0</li>
+  <li><strong>JNA</strong> — Apache License 2.0</li>
+  <li><strong>AndroidX / Material Components</strong> — Apache License 2.0</li>
+</ul>
+
+<h3>10. 政策变更</h3>
+<p>若本政策有实质性变更，我们会更新本页顶部的「最后更新」日期，并在应用更新说明中注明。</p>
+
+<h3>11. 联系我们</h3>
+<p>如对本隐私政策有任何疑问，请联系：<a href="mailto:smzone66666@gmail.com">smzone66666@gmail.com</a></p>
+<p>开发者：SMZ Dev</p>
+
+<!-- ==================== English ==================== -->
+<h2 id="en">English</h2>
+
+<div class="callout">
+  <strong>In one sentence:</strong> this app collects nothing, uploads nothing, and shares nothing.
+  Every recording, photo, and note stays on your own phone.
+  The app <strong>does not even request internet access</strong>, so it is technically
+  incapable of sending your data anywhere.
+</div>
+
+<h3>1. What we collect</h3>
+<p><strong>We collect no personal information.</strong> There are no accounts, no sign-up, and no login.
+The app does not read device identifiers (IMEI, advertising ID, Android ID) and contains no
+analytics, crash-reporting, or advertising SDKs.</p>
+
+<h3>2. Permissions the app uses, and why</h3>
+<table>
+  <tr><th>Permission</th><th>Purpose</th><th>Where data goes</th></tr>
+  <tr>
+    <td>Microphone<br><code>RECORD_AUDIO</code></td>
+    <td>Records your voice memos. <strong>Recording only starts when you trigger it</strong>
+        (double-tap volume down with the screen off, or tap the notification button).
+        The app does not listen continuously.</td>
+    <td>Audio is written only to app-private storage on your device</td>
+  </tr>
+  <tr>
+    <td>Notifications<br><code>POST_NOTIFICATIONS</code></td>
+    <td>Shows an ongoing notification while bedtime mode is active, so you always know the
+        service is running and can stop it in one tap.</td>
+    <td>No data produced</td>
+  </tr>
+  <tr>
+    <td>Foreground service<br><code>FOREGROUND_SERVICE</code></td>
+    <td>Lets the app respond to your recording trigger while the screen is off.</td>
+    <td>No data produced</td>
+  </tr>
+  <tr>
+    <td>Wake lock / Vibrate</td>
+    <td>Stays responsive with the screen off; vibrates to confirm recording start and stop
+        so you can operate it with your eyes closed.</td>
+    <td>No data produced</td>
+  </tr>
+  <tr>
+    <td>Taking photos</td>
+    <td>Attaches photos to notes. The app <strong>does not request camera permission</strong>;
+        it hands off to your system camera app instead.</td>
+    <td>Photos are written only to app-private storage on your device</td>
+  </tr>
+</table>
+<p>The app does <strong>not</strong> request: internet access, location, contacts, phone state,
+external storage, or accessibility services.</p>
+
+<h3>3. Where your data is stored</h3>
+<p>Everything stays in app-private directories on your device, which other apps cannot read:</p>
+<ul>
+  <li>Recordings and transcripts: <code>/Android/data/com.inspiration.sleeprecorder/files/Music/Recordings/</code></li>
+  <li>Note text and attachments (photos, audio): app internal storage</li>
+  <li>Settings (such as the bedtime-mode toggle): app-private SharedPreferences</li>
+</ul>
+<p>This data is <strong>not backed up to the cloud</strong> — Android Auto Backup is disabled in this app.</p>
+
+<h3>4. How speech-to-text works</h3>
+<p>Speech recognition runs <strong>entirely on your device</strong>, using a bundled open-source
+offline model (Vosk, Apache-2.0). Audio is <strong>never</strong> sent to a cloud recognition service.</p>
+
+<h3>5. Data sharing</h3>
+<p>We share your data with no one, because we never hold it.</p>
+<p>The only way data leaves the app is when you deliberately choose it: tapping "Share" on a
+recording, or "Copy" to put a transcript on your clipboard, hands that content to the app you pick.
+What happens next is governed by that app's own privacy policy.</p>
+
+<h3>6. Retention and deletion</h3>
+<ul>
+  <li>You can delete any recording, note, or photo in the app at any time; deleting removes it from the device.</li>
+  <li><strong>Uninstalling the app deletes all of its data</strong> — nothing else is required.</li>
+  <li>We operate no servers, so there is no "request deletion from us" process.</li>
+</ul>
+
+<h3>7. Children's privacy</h3>
+<p>This is a general-purpose voice-memo tool. It is not directed at children under 13 and does not
+knowingly collect information from children (indeed, it collects no information from anyone).</p>
+
+<h3>8. Lawful use of recording</h3>
+<p>Please note that many jurisdictions restrict recording other people.
+<strong>Do not record others without their consent</strong>, and follow the recording laws that
+apply where you live. This app is intended for your own voice memos.</p>
+
+<h3>9. Open-source components</h3>
+<ul>
+  <li><strong>Vosk</strong> (speech recognition engine) — Apache License 2.0</li>
+  <li><strong>vosk-model-small-cn-0.22</strong> (Chinese speech model) — Apache License 2.0</li>
+  <li><strong>JNA</strong> — Apache License 2.0</li>
+  <li><strong>AndroidX / Material Components</strong> — Apache License 2.0</li>
+</ul>
+
+<h3>10. Changes to this policy</h3>
+<p>If this policy changes materially, we will update the "Last updated" date at the top of this page
+and note it in the app's release notes.</p>
+
+<h3>11. Contact</h3>
+<p>Questions about this policy: <a href="mailto:smzone66666@gmail.com">smzone66666@gmail.com</a></p>
+<p>Developer: SMZ Dev</p>
+
+</div>
+</body>
+</html>
